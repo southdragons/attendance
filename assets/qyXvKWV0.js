@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{D as e,t,z as n}from"#entry";var r={},i={class:`t-cap mt-2 px-1`,"data-testid":`past-notice`},a=Object.assign(t(r,[[`render`,function(t,r){return n(),e(`p`,i,`個人情報保護のため、過去の出欠記録は閲覧できません。`)}]]),{__name:`PastNotice`});export{a as t};
